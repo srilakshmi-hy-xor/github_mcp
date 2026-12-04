@@ -64,6 +64,9 @@ public:
  
         cout << "Average Salary: " << average << endl;
     }
+    void displayEmployeeCount() {
+    cout << "Total Employees: " << employees.size() << endl;
+}
 };
  
 int main() {
